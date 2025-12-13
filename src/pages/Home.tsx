@@ -1,6 +1,9 @@
 import Navbar from "../components/Navbar";
 import StarBackground from "../components/StarBackground";
 import ThemeToggle from "../components/ThemeToggle";
+import HeroSection from "../components/HeroSection";
+import AboutSection from "../components/About";
+import { SkillsSection } from "../components/SkillSection";
 
 export default function Home() {
   return (
@@ -15,6 +18,8 @@ export default function Home() {
       <main>
         {/* First Section */}
         <HeroSection/>
+        <AboutSection/>
+        <SkillsSection/>
       </main>
       {/* Footer */}
     </div>

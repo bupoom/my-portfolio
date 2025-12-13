@@ -42,7 +42,7 @@ export default function Navbar() {
             return (
               <a
                 key={href + "-key-home"}
-                href={href}
+                href={"#"+href}
                 className="text-foreground/80 hover:text-primary transition-colors duration-300"
               >
                 {name}
@@ -70,7 +70,7 @@ export default function Navbar() {
               return (
                 <a
                   key={href + "-key-home"}
-                  href={href}
+                  href={"#"+href}
                   className="block text-forground/80 hover:text-primary transition-colors duration-300"
                   onClick={() => setIsMenuOpen(false)}
                 >
