@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { cn } from "../lib/util";
+import { cn } from "../../lib/util";
 
 const skills = [
   { name: "HTML/CSS", level: 80, category: "frontend" },

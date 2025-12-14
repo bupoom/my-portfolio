@@ -127,17 +127,17 @@ export default function ProjectAndExperience() {
   return (
     <section
       id="projects"
-      className="flex m-20 items-center justify-center bg-secondary/30 gap-12"
+      className="grid grid-cols-1 lg:grid-cols-2 my-20 bg-secondary/30 gap-20"
     >
-      <div >
+      <div className="sm:my-10 flex flex-col items-center lg:items-end ">
         <h3 className="text-2xl text-foreground font-bold mb-6">
           Projects
         </h3>
         <ObjectSection slides={Projects} />
       </div>
-      <div>
+      <div className="sm:my-10 flex flex-col items-center lg:items-start ">
         <h3 className="text-2xl text-foreground font-bold mb-6">
-          Work Exprience
+          Work Experience
         </h3>
         <ObjectSection slides={Exprience_list} />
       </div>

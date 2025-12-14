@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { cn } from "../lib/util";
+import { cn } from "../../lib/util";
 import { Menu, X } from "lucide-react";
 
 const navItem = [

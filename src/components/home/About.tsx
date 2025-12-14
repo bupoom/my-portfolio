@@ -1,5 +1,5 @@
 import { Github, Instagram, Mail, MessageCircle } from "lucide-react";
-import { ContractList } from "../../personalData";
+import { ContractList } from "../../../personalData";
 
 type contract = {
   id: string;

@@ -1,10 +1,10 @@
-import Navbar from "../components/Navbar";
-import StarBackground from "../components/StarBackground";
-import ThemeToggle from "../components/ThemeToggle";
-import HeroSection from "../components/HeroSection";
-import AboutSection from "../components/About";
-import SkillsSection from "../components/SkillSection";
-import ProjectSection from "../components/Project";
+import Navbar from "../components/home/Navbar";
+import StarBackground from "../components/common/StarBackground";
+import ThemeToggle from "../components/common/ThemeToggle";
+import HeroSection from "../components/home/HeroSection";
+import AboutSection from "../components/home/About";
+import SkillsSection from "../components/home/SkillSection";
+import ProjectSection from "../components/home/Project";
 
 export default function Home() {
   return (

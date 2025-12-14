@@ -1,6 +1,6 @@
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
-import { cn } from "../lib/util";
+import { cn } from "../../lib/util";
 
 export default function ThemeToggle() {
   const [isDarkMode, setIsDarkMode] = useState<boolean>(false);
