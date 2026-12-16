@@ -1,73 +1,64 @@
-# React + TypeScript + Vite
+# my-portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, built with React and TypeScript.
 
-Currently, two official plugins are available:
+> **Status: work in progress.** The project is set up and the navigation bar works, but the page content has not been written yet.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<!-- Add a screenshot or live demo link here when the site is deployed -->
 
-## React Compiler
+## What is done so far
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Project setup with Vite, React 19 and TypeScript
+- Tailwind CSS 4 for styling
+- Routing with React Router (home page and a 404 page)
+- Responsive navbar with a mobile menu
+- An `@` shortcut for importing from `src/`
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Part | What I use |
+|---|---|
+| Framework | [React](https://react.dev) 19 with TypeScript |
+| Build tool | [Vite](https://vite.dev) 7 |
+| Styling | [Tailwind CSS](https://tailwindcss.com) 4 |
+| Routing | [React Router](https://reactrouter.com) 7 |
+| Icons | [Lucide](https://lucide.dev) |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Run it
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+You need [Node.js](https://nodejs.org) 20.19 or newer (Vite 7 requires it).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open the address that Vite prints (usually <http://localhost:5173>).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the dev server |
+| `npm run build` | Type-check and build for production |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Check the code with ESLint |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Project layout
+
 ```
+src/
+  pages/        Home and NotFound pages
+  components/   Navbar
+  App.tsx       routes
+  main.tsx      entry point
+```
+
+## Next steps
+
+- [ ] Write the Home page (intro, projects, skills, contact)
+- [ ] Replace the placeholder logo and nav links in the navbar
+- [ ] Deploy and add the live link here
+
+## Learn more
+
+- [Vite: deploying a static site](https://vite.dev/guide/static-deploy)
+- [React Router documentation](https://reactrouter.com)
